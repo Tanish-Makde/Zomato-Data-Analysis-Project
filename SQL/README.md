@@ -1,1 +1,1 @@
-This folder contains SQL queries written to analyze the Zomato restaurant dataset.
+This folder contains the SQL script used for analyzing the Zomato restaurant dataset.
