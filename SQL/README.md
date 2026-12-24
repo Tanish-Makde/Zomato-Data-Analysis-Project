@@ -1,4 +1,4 @@
-SQL – Zomato Restaurant Data Analysis
+# SQL – Zomato Restaurant Data Analysis
 
 Overview
 
